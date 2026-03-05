@@ -1,4 +1,3 @@
----
 title: "Air Quaity in Columbus"
 image: "../hazy_wildfire_sunset"
 categories:
@@ -25,6 +24,9 @@ In this activity, we analyze air quality data collected by the U.S. Environmenta
 * [Air Quality System(AQS)](https://www.epa.gov/outdoor-air-quality-data/download-daily-data)
 * [Download All Air Quality Data (CSV)](./air-quality_all.csv)
 * [Download Columbus Pollutants Data (CSV)](./columbus-pollutants.csv)
+
+
+
 
 
 
